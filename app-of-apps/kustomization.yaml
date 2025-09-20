@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:         
+  tssc/gitops: shsingh-jenkins 
+  janus-idp.io/tekton: shsingh-jenkins
+  backstage.io/kubernetes-id: shsingh-jenkins
+  backstage.io/kubernetes-namespace: tssc-jenkins 
+  app.kubernetes.io/part-of: shsingh-jenkins
+resources:
+  - application-dev.yaml
+  - application-stage.yaml
+  - application-prod.yaml
